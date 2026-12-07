@@ -11,8 +11,8 @@ Dauer: etwa 2 Minuten.
 
 ## Direkter Einstieg
 
-- **[Aktuelle Kurse](https://app.pagescms.org/feldenkrais-jakobi/feldenkrais-jakobi.github.io/main/file/kurse)**
-- **[Einzelbehandlung](https://app.pagescms.org/feldenkrais-jakobi/feldenkrais-jakobi.github.io/main/file/einzelbehandlung)**
+- **[Aktuelle Kurse](https://app.pagescms.org/github/feldenkrais-jakobi/feldenkrais-jakobi.github.io/main/file/kurse)**
+- **[Einzelbehandlung](https://app.pagescms.org/github/feldenkrais-jakobi/feldenkrais-jakobi.github.io/main/file/einzelbehandlung)**
 
 Leg dir diese Links als Lesezeichen an.
 

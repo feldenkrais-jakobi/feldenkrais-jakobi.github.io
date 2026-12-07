@@ -3,7 +3,8 @@ content:
     label: "Aktuelle Kurse"
     type: file
     path: content/termine-kurse.html
-    format: raw
+    format: yaml-frontmatter
+    delimiters: ["<!--", "-->"]
     fields:
       - name: body
         label: "Aktuelle Kurse"
@@ -18,7 +19,8 @@ content:
     label: "Einzelbehandlung (FI)"
     type: file
     path: content/termine-einzelbehandlung.html
-    format: raw
+    format: yaml-frontmatter
+    delimiters: ["<!--", "-->"]
     fields:
       - name: body
         label: "Einzelbehandlung (FI)"
